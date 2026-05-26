@@ -1,0 +1,6 @@
+{
+  "name": "Renger AI",
+  "description": "All-in-one AI Tools Hub with a built-in Gemini Assistant, AI Image Generator, Text & Code tools, and a categorized directory of 50+ free AI tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
